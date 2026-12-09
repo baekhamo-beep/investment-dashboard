@@ -33,9 +33,9 @@
     "price_basis": "Yahoo unadjusted close; completed sessions only",
     "next_session": "2026-12-09",
     "next_open_utc": "2026-12-09T14:30:00+00:00",
-    "updated_utc": "2026-12-09T00:25:28.152438+00:00"
+    "updated_utc": "2026-12-09T08:27:33.309229+00:00"
   },
-  "updated_utc": "2026-12-09T00:25:28Z",
+  "updated_utc": "2026-12-09T08:27:33Z",
   "nasdaq": {
     "drawdown_pct": -14.47,
     "rsi": 48.1,
@@ -55,11 +55,11 @@
   },
   "vix": 21.83,
   "fear_greed": {
-    "value": 30.7,
+    "value": 30.6,
     "classification": "fear",
-    "prev_close": 32.0,
-    "prev_1w": 32.5,
-    "prev_1m": 24.4,
+    "prev_close": 30.7,
+    "prev_1w": 43.2,
+    "prev_1m": 31.5,
     "source": "CNN Business"
   },
   "etf_prices": {
@@ -69,8 +69,8 @@
     "AVUV": 116.53,
     "SGOV": 100.49
   },
-  "usd_krw": 1324.1,
-  "kiwoom_price": 9350,
+  "usd_krw": 1320.7,
+  "kiwoom_price": 9180,
   "mps": {
     "trend": 0,
     "momentum": 0,
