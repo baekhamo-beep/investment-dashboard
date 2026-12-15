@@ -33,9 +33,9 @@
     "price_basis": "Yahoo unadjusted close; completed sessions only",
     "next_session": "2026-12-15",
     "next_open_utc": "2026-12-15T14:30:00+00:00",
-    "updated_utc": "2026-12-15T09:05:39.919543+00:00"
+    "updated_utc": "2026-12-15T11:03:05.678074+00:00"
   },
-  "updated_utc": "2026-12-15T09:05:39Z",
+  "updated_utc": "2026-12-15T11:03:05Z",
   "nasdaq": {
     "drawdown_pct": -16.83,
     "rsi": 43.0,
@@ -53,9 +53,9 @@
     "above_ma200": false,
     "above_ma50": false
   },
-  "vix": 23.75,
+  "vix": 24.18,
   "fear_greed": {
-    "value": 23.9,
+    "value": 23.8,
     "classification": "extreme fear",
     "prev_close": 23.9,
     "prev_1w": 29.3,
@@ -69,7 +69,7 @@
     "AVUV": 110.57,
     "SGOV": 100.56
   },
-  "usd_krw": 1339.2,
+  "usd_krw": 1339.3,
   "kiwoom_price": 9215,
   "mps": {
     "trend": 0,
