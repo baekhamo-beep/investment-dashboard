@@ -33,48 +33,48 @@
     "price_basis": "Yahoo unadjusted close; completed sessions only",
     "next_session": "2026-12-18",
     "next_open_utc": "2026-12-18T14:30:00+00:00",
-    "updated_utc": "2026-12-18T03:06:09.630576+00:00"
+    "updated_utc": "2026-12-18T17:03:10.825437+00:00"
   },
-  "updated_utc": "2026-12-18T03:06:09Z",
+  "updated_utc": "2026-12-18T17:03:10Z",
   "nasdaq": {
-    "drawdown_pct": -12.15,
-    "rsi": 55.5,
-    "ma200_dev_pct": -2.71,
-    "ma50_dev_pct": -1.79,
-    "current_price": 667.39,
+    "drawdown_pct": -10.94,
+    "rsi": 56.0,
+    "ma200_dev_pct": -1.43,
+    "ma50_dev_pct": -0.23,
+    "current_price": 676.53,
     "peak_price": 759.66,
-    "sma50_price": 679.53,
-    "sma200_price": 686.0,
-    "momentum_6m": -9.47,
-    "return_20d_pct": 3.46,
-    "return_60d_pct": -9.95,
-    "return_63d_pct": -7.4,
-    "return_126d_pct": -9.69,
+    "sma50_price": 678.11,
+    "sma200_price": 686.34,
+    "momentum_6m": -5.1,
+    "return_20d_pct": 11.19,
+    "return_60d_pct": -9.13,
+    "return_63d_pct": -8.76,
+    "return_126d_pct": -8.23,
     "above_ma200": false,
     "above_ma50": false
   },
-  "vix": 20.38,
+  "vix": 18.02,
   "fear_greed": {
-    "value": 32.0,
+    "value": 40.7,
     "classification": "fear",
-    "prev_close": 22.6,
-    "prev_1w": 24.5,
-    "prev_1m": 26.0,
+    "prev_close": 32.0,
+    "prev_1w": 27.8,
+    "prev_1m": 29.9,
     "source": "CNN Business"
   },
   "etf_prices": {
-    "QLD": 74.78,
-    "SPMO": null,
-    "SCHD": 33.69,
-    "AVUV": null,
-    "SGOV": null
+    "QLD": 76.82,
+    "SPMO": 129.56,
+    "SCHD": 34.37,
+    "AVUV": 112.18,
+    "SGOV": 100.3
   },
-  "usd_krw": 1342.6,
-  "kiwoom_price": 9610,
+  "usd_krw": 1341.3,
+  "kiwoom_price": 9540,
   "mps": {
     "trend": 0,
     "momentum": 0,
-    "vix": 0,
-    "total": 0
+    "vix": 1,
+    "total": 1
   }
 }
