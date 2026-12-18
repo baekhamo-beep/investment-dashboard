@@ -33,9 +33,9 @@
     "price_basis": "Yahoo unadjusted close; completed sessions only",
     "next_session": "2026-12-18",
     "next_open_utc": "2026-12-18T14:30:00+00:00",
-    "updated_utc": "2026-12-17T22:36:51.191712+00:00"
+    "updated_utc": "2026-12-18T03:06:09.630576+00:00"
   },
-  "updated_utc": "2026-12-17T22:36:51Z",
+  "updated_utc": "2026-12-18T03:06:09Z",
   "nasdaq": {
     "drawdown_pct": -12.15,
     "rsi": 55.5,
@@ -64,13 +64,13 @@
   },
   "etf_prices": {
     "QLD": 74.78,
-    "SPMO": 129.13,
+    "SPMO": null,
     "SCHD": 33.69,
-    "AVUV": 110.32,
-    "SGOV": 100.58
+    "AVUV": null,
+    "SGOV": null
   },
-  "usd_krw": 1339.8,
-  "kiwoom_price": 9430,
+  "usd_krw": 1342.6,
+  "kiwoom_price": 9610,
   "mps": {
     "trend": 0,
     "momentum": 0,
