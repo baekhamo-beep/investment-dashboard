@@ -33,9 +33,9 @@
     "price_basis": "Yahoo unadjusted close; completed sessions only",
     "next_session": "2026-12-28",
     "next_open_utc": "2026-12-28T14:30:00+00:00",
-    "updated_utc": "2026-12-24T18:02:39.149911+00:00"
+    "updated_utc": "2026-12-24T19:42:48.707837+00:00"
   },
-  "updated_utc": "2026-12-24T18:02:39Z",
+  "updated_utc": "2026-12-24T19:42:48Z",
   "nasdaq": {
     "drawdown_pct": -10.22,
     "rsi": 60.2,
@@ -53,9 +53,9 @@
     "above_ma200": false,
     "above_ma50": true
   },
-  "vix": 15.02,
+  "vix": 14.82,
   "fear_greed": {
-    "value": 54.1,
+    "value": 54.3,
     "classification": "neutral",
     "prev_close": 48.7,
     "prev_1w": 37.4,
@@ -63,13 +63,13 @@
     "source": "CNN Business"
   },
   "etf_prices": {
-    "QLD": 77.82,
-    "SPMO": 129.0,
+    "QLD": 77.81,
+    "SPMO": 129.01,
     "SCHD": 34.82,
-    "AVUV": 113.19,
+    "AVUV": 113.2,
     "SGOV": 100.37
   },
-  "usd_krw": 1334.1,
+  "usd_krw": 1333.4,
   "kiwoom_price": 9665,
   "mps": {
     "trend": 0,
