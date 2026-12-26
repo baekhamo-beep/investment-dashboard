@@ -33,9 +33,9 @@
     "price_basis": "Yahoo unadjusted close; completed sessions only",
     "next_session": "2026-12-28",
     "next_open_utc": "2026-12-28T14:30:00+00:00",
-    "updated_utc": "2026-12-26T03:45:39.031090+00:00"
+    "updated_utc": "2026-12-26T17:05:43.207494+00:00"
   },
-  "updated_utc": "2026-12-26T03:45:39Z",
+  "updated_utc": "2026-12-26T17:05:43Z",
   "nasdaq": {
     "drawdown_pct": -10.22,
     "rsi": 60.2,
@@ -69,7 +69,7 @@
     "AVUV": 113.2,
     "SGOV": 100.37
   },
-  "usd_krw": null,
+  "usd_krw": 1332.8,
   "kiwoom_price": 9665,
   "mps": {
     "trend": 0,
