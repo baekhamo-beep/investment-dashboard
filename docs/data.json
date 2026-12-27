@@ -33,9 +33,9 @@
     "price_basis": "Yahoo unadjusted close; completed sessions only",
     "next_session": "2026-12-28",
     "next_open_utc": "2026-12-28T14:30:00+00:00",
-    "updated_utc": "2026-12-27T03:19:30.561894+00:00"
+    "updated_utc": "2026-12-27T17:36:53.508003+00:00"
   },
-  "updated_utc": "2026-12-27T03:19:30Z",
+  "updated_utc": "2026-12-27T17:36:53Z",
   "nasdaq": {
     "drawdown_pct": -10.22,
     "rsi": 60.2,
