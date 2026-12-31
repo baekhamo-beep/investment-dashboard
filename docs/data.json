@@ -11,7 +11,7 @@
     "cooldown_remaining": 0,
     "above_days": 0,
     "version": "Q123_CANONICAL_V2",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "signal_date": null,
     "execution": null,
     "last_transition": {
@@ -24,38 +24,38 @@
       "to_asset": "QQQ"
     },
     "indicators": {
-      "close": 674.719970703125,
-      "sma50": 671.1538000488281,
-      "sma200": 689.3647003173828,
-      "ret63": -0.0856585619232696,
-      "ret126": -0.08375889688490301
+      "close": 669.6300048828125,
+      "sma50": 670.1792004394531,
+      "sma200": 689.7109503173829,
+      "ret63": -0.0948132700658526,
+      "ret126": -0.07658890927125539
     },
     "price_basis": "Yahoo unadjusted close; completed sessions only",
-    "next_session": "2026-12-30",
-    "next_open_utc": "2026-12-30T14:30:00+00:00",
-    "updated_utc": "2026-12-30T20:29:12.498402+00:00"
+    "next_session": "2026-12-31",
+    "next_open_utc": "2026-12-31T14:30:00+00:00",
+    "updated_utc": "2026-12-31T04:15:06.705506+00:00"
   },
-  "updated_utc": "2026-12-30T20:29:12Z",
+  "updated_utc": "2026-12-31T04:15:06Z",
   "nasdaq": {
-    "drawdown_pct": -11.82,
-    "rsi": 56.3,
-    "ma200_dev_pct": -2.78,
-    "ma50_dev_pct": -0.07,
-    "current_price": 668.69,
+    "drawdown_pct": -11.7,
+    "rsi": 56.7,
+    "ma200_dev_pct": -2.65,
+    "ma50_dev_pct": 0.07,
+    "current_price": 669.63,
     "peak_price": 758.34,
-    "sma50_price": 669.16,
+    "sma50_price": 669.18,
     "sma200_price": 687.83,
-    "momentum_6m": -5.9,
-    "return_20d_pct": 0.54,
-    "return_60d_pct": -11.82,
-    "return_63d_pct": -9.45,
-    "return_126d_pct": -7.53,
+    "momentum_6m": -5.77,
+    "return_20d_pct": 0.68,
+    "return_60d_pct": -11.7,
+    "return_63d_pct": -9.32,
+    "return_126d_pct": -7.4,
     "above_ma200": false,
-    "above_ma50": false
+    "above_ma50": true
   },
-  "vix": 17.43,
+  "vix": 16.82,
   "fear_greed": {
-    "value": 43.4,
+    "value": 44.4,
     "classification": "fear",
     "prev_close": 49.2,
     "prev_1w": 51.7,
@@ -63,13 +63,13 @@
     "source": "CNN Business"
   },
   "etf_prices": {
-    "QLD": 75.0,
-    "SPMO": 126.95,
-    "SCHD": 34.72,
-    "AVUV": 111.42,
+    "QLD": 75.22,
+    "SPMO": 127.06,
+    "SCHD": 34.71,
+    "AVUV": 111.36,
     "SGOV": 100.4
   },
-  "usd_krw": 1335.0,
+  "usd_krw": 1329.0,
   "kiwoom_price": 9630,
   "mps": {
     "trend": 0,
